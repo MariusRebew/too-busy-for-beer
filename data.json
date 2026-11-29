@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T14:06:35.399499+00:00",
-  "generated_label": "29.11.2026, 14:06",
+  "generated_at": "2026-11-29T23:06:02.400837+00:00",
+  "generated_label": "29.11.2026, 23:06",
   "title": "Too busy for Beer – Boots-Wächter",
   "trip_date": "2026-07-26",
   "trip_date_label": "26.07.2026",
@@ -58,53 +58,16 @@
   ],
   "weather_ampel_overall": "gelb",
   "algae": {
-    "status_label": "Warnung aktiv",
+    "status_label": "Status unklar",
     "ampel": "gelb",
-    "summary": "Es wird weiterhin vor dem Baden in der Donau abgeraten (Blaualgen/Cyanobakterien). Nicht schwimmen, nichts schlucken, Hände nicht im Flusswasser abspülen.",
-    "last_checked": "29.11.2026, 14:06",
+    "summary": "Keine eindeutigen aktuellen Meldungen gefunden. Im Zweifel kein Baden – amtliche Seite prüfen (Link unten).",
+    "last_checked": "29.11.2026, 23:06",
     "official_url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/",
-    "news": [
-      {
-        "title": "Informationen des Gesundheitsamtes Kelheim - aktueller Sachstand (2) - Landkreis Kelheim",
-        "link": "https://www.landkreis-kelheim.de/landratsamt/meldungen/informationen-des-gesundheitsamtes-kelheim-aktueller-sachstand-2/",
-        "date": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "source": "Landkreis Kelheim"
-      },
-      {
-        "title": "Gesundheitsamt gibt Entwarnung: Keine Blaualgen in Donau nach neuen Tests festgestellt - DIE ZEIT",
-        "link": "https://www.zeit.de/news/2026-07/23/keine-blaualgen-in-donau-nach-neuen-tests-festgestellt",
-        "date": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "source": "DIE ZEIT"
-      },
-      {
-        "title": "Keine Blaualgen-Belastung mehr in der Donau im Kreis Kelheim - charivari.com",
-        "link": "https://www.charivari.com/keine-blaualgen-belastung-mehr-in-der-donau-im-kreis-kelheim-1218553/",
-        "date": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "source": "charivari.com"
-      },
-      {
-        "title": "Kelheim: Kein gehäuftes Blaualgenaufkommen in der Donau - TV Aktuell",
-        "link": "https://www.tvaktuell.com/mediathek/video/kelheim-kein-gehaeuftes-blaualgenaufkommen-in-der-donau/",
-        "date": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "source": "TV Aktuell"
-      },
-      {
-        "title": "Blaualgen in der Donau: Badestelle in Neuburg aktuell nicht betroffen - Augsburger Allgemeine",
-        "link": "https://www.augsburger-allgemeine.de/neuburg/blaualgen-in-der-donau-neuburger-badestelle-laut-behoerden-sicher-114809276",
-        "date": "Mon, 20 Jul 2026 07:00:00 GMT",
-        "source": "Augsburger Allgemeine"
-      },
-      {
-        "title": "Nach Blaualgen-Vorfall in Kelheim: Gesundheitsamt informiert über Neuburger Badestelle - Donaukurier",
-        "link": "https://www.donaukurier.de/lokales/landkreis-neuburg-schrobenhausen/gesundheitsamt-beobachtet-neuburger-badestelle-21580076",
-        "date": "Sat, 18 Jul 2026 07:00:00 GMT",
-        "source": "Donaukurier"
-      }
-    ]
+    "news": []
   },
   "trip_ampel": "gelb",
   "spruch": {
-    "text": "Ist das Fass an Bord erst leer, lenkt sich auch das Boot nicht mehr.",
+    "text": "Wer die Karte nicht mehr liest, weiß auch bald nicht, wo er ist.",
     "by": "Käpt'n Flo · Weisheit des Tages"
   },
   "flow": {
@@ -117,7 +80,7 @@
     "distance_km": 14
   },
   "previous": {
-    "generated_at": "2026-11-28T22:43:39.415881+00:00",
+    "generated_at": "2026-11-29T14:06:35.399499+00:00",
     "locations": {
       "start": {
         "tmax_median": null,
