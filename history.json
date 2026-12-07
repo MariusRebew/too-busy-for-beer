@@ -1,19 +1,5 @@
 [
   {
-    "ts": "2026-10-15T05:22:46.103642+00:00",
-    "label": "15.10.2026, 05:22",
-    "tmax": {
-      "start": null,
-      "ziel": null
-    },
-    "rain": {
-      "start": null,
-      "ziel": null
-    },
-    "weather_ampel": "gelb",
-    "algae_ampel": "gelb"
-  },
-  {
     "ts": "2026-10-15T11:20:52.924207+00:00",
     "label": "15.10.2026, 11:20",
     "tmax": {
@@ -1668,6 +1654,20 @@
   {
     "ts": "2026-12-06T23:15:03.607264+00:00",
     "label": "06.12.2026, 23:15",
+    "tmax": {
+      "start": null,
+      "ziel": null
+    },
+    "rain": {
+      "start": null,
+      "ziel": null
+    },
+    "weather_ampel": "gelb",
+    "algae_ampel": "gelb"
+  },
+  {
+    "ts": "2026-12-07T16:52:05.056960+00:00",
+    "label": "07.12.2026, 16:52",
     "tmax": {
       "start": null,
       "ziel": null
