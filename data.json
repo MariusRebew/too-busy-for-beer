@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T22:18:22.707639+00:00",
-  "generated_label": "08.12.2026, 22:18",
+  "generated_at": "2026-12-09T18:49:28.904751+00:00",
+  "generated_label": "09.12.2026, 18:49",
   "title": "Too busy for Beer – Boots-Wächter",
   "trip_date": "2026-07-26",
   "trip_date_label": "26.07.2026",
   "trip_start_time": "10:00",
-  "days_until": -135,
+  "days_until": -136,
   "locations": [
     {
       "id": "start",
@@ -61,9 +61,15 @@
     "status_label": "Warnung aktiv",
     "ampel": "gelb",
     "summary": "Es wird weiterhin vor dem Baden in der Donau abgeraten (Blaualgen/Cyanobakterien). Nicht schwimmen, nichts schlucken, Hände nicht im Flusswasser abspülen.",
-    "last_checked": "08.12.2026, 22:18",
+    "last_checked": "09.12.2026, 18:49",
     "official_url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/",
     "news": [
+      {
+        "title": "Informationen des Gesundheitsamtes Kelheim - aktueller Sachstand (2) - Landkreis Kelheim",
+        "link": "https://www.landkreis-kelheim.de/landratsamt/meldungen/informationen-des-gesundheitsamtes-kelheim-aktueller-sachstand-2/",
+        "date": "Thu, 23 Jul 2026 07:00:00 GMT",
+        "source": "Landkreis Kelheim"
+      },
       {
         "title": "Keine Blaualgen-Belastung mehr in der Donau im Kreis Kelheim - charivari.com",
         "link": "https://www.charivari.com/keine-blaualgen-belastung-mehr-in-der-donau-im-kreis-kelheim-1218553/",
@@ -75,12 +81,6 @@
         "link": "https://www.zeit.de/news/2026-07/23/keine-blaualgen-in-donau-nach-neuen-tests-festgestellt",
         "date": "Thu, 23 Jul 2026 07:00:00 GMT",
         "source": "DIE ZEIT"
-      },
-      {
-        "title": "Informationen des Gesundheitsamtes Kelheim - aktueller Sachstand (2) - Landkreis Kelheim",
-        "link": "https://www.landkreis-kelheim.de/landratsamt/meldungen/informationen-des-gesundheitsamtes-kelheim-aktueller-sachstand-2/",
-        "date": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "source": "Landkreis Kelheim"
       },
       {
         "title": "Gesundheitsamt Kelheim gibt indirekt Entwarnung: Keine Massen an Blaualgen in der Donau - Mittelbayerische Zeitung",
@@ -104,20 +104,20 @@
   },
   "trip_ampel": "gelb",
   "spruch": {
-    "text": "Trinkt die Crew schon vor dem Kai, ist der Heimweg einerlei.",
+    "text": "Blubbert das Radler leis im Krug, war's Kinderbier – und nie genug.",
     "by": "Käpt'n Flo · Weisheit des Tages"
   },
   "flow": {
-    "discharge": 111,
+    "discharge": 107,
     "kmh": 1.4,
-    "minutes": 17,
-    "halbe": 1.0,
+    "minutes": 16,
+    "halbe": 0.9,
     "level": "mittel",
     "level_emoji": "🟡",
     "distance_km": 14
   },
   "previous": {
-    "generated_at": "2026-12-08T05:38:16.331709+00:00",
+    "generated_at": "2026-12-08T22:18:22.707639+00:00",
     "locations": {
       "start": {
         "tmax_median": null,
