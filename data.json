@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T19:50:55.880394+00:00",
-  "generated_label": "13.12.2026, 19:50",
+  "generated_at": "2026-12-14T22:19:49.356013+00:00",
+  "generated_label": "14.12.2026, 22:19",
   "title": "Too busy for Beer – Boots-Wächter",
   "trip_date": "2026-07-26",
   "trip_date_label": "26.07.2026",
   "trip_start_time": "10:00",
-  "days_until": -140,
+  "days_until": -141,
   "locations": [
     {
       "id": "start",
@@ -61,7 +61,7 @@
     "status_label": "Warnung aktiv",
     "ampel": "gelb",
     "summary": "Es wird weiterhin vor dem Baden in der Donau abgeraten (Blaualgen/Cyanobakterien). Nicht schwimmen, nichts schlucken, Hände nicht im Flusswasser abspülen.",
-    "last_checked": "13.12.2026, 19:50",
+    "last_checked": "14.12.2026, 22:19",
     "official_url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/",
     "news": [
       {
@@ -71,10 +71,10 @@
         "source": "Landkreis Kelheim"
       },
       {
-        "title": "Keine Blaualgen-Belastung mehr in der Donau im Kreis Kelheim - Radio Charivari",
+        "title": "Keine Blaualgen-Belastung mehr in der Donau im Kreis Kelheim - charivari.com",
         "link": "https://www.charivari.com/keine-blaualgen-belastung-mehr-in-der-donau-im-kreis-kelheim-1218553/",
         "date": "Thu, 23 Jul 2026 07:00:00 GMT",
-        "source": "Radio Charivari"
+        "source": "charivari.com"
       },
       {
         "title": "Gesundheitsamt gibt Entwarnung: Keine Blaualgen in Donau nach neuen Tests festgestellt - DIE ZEIT",
@@ -104,20 +104,20 @@
   },
   "trip_ampel": "gelb",
   "spruch": {
-    "text": "Zeigt die Ampel oben rot, bleib an Land – sonst droht der Tod.",
+    "text": "Wer am Steuer gähnt und schwankt, hat dem Fass zu tief gedankt.",
     "by": "Käpt'n Flo · Weisheit des Tages"
   },
   "flow": {
-    "discharge": 410,
-    "kmh": 5.3,
-    "minutes": 62,
-    "halbe": 3.5,
+    "discharge": 534,
+    "kmh": 6.9,
+    "minutes": 81,
+    "halbe": 4.6,
     "level": "hoch",
     "level_emoji": "🟢",
     "distance_km": 14
   },
   "previous": {
-    "generated_at": "2026-12-12T20:36:58.102790+00:00",
+    "generated_at": "2026-12-13T19:50:55.880394+00:00",
     "locations": {
       "start": {
         "tmax_median": null,
