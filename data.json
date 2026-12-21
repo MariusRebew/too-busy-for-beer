@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T12:52:03.814771+00:00",
-  "generated_label": "21.12.2026, 12:52",
+  "generated_at": "2026-12-21T23:31:19.478247+00:00",
+  "generated_label": "21.12.2026, 23:31",
   "title": "Too busy for Beer – Boots-Wächter",
   "trip_date": "2026-07-26",
   "trip_date_label": "26.07.2026",
@@ -61,13 +61,13 @@
     "status_label": "Status unklar",
     "ampel": "gelb",
     "summary": "Keine eindeutigen aktuellen Meldungen gefunden. Im Zweifel kein Baden – amtliche Seite prüfen (Link unten).",
-    "last_checked": "21.12.2026, 12:52",
+    "last_checked": "21.12.2026, 23:31",
     "official_url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/",
     "news": []
   },
   "trip_ampel": "gelb",
   "spruch": {
-    "text": "Ist das Fass an Bord erst leer, lenkt sich auch das Boot nicht mehr.",
+    "text": "Wer die Karte nicht mehr liest, weiß auch bald nicht, wo er ist.",
     "by": "Käpt'n Flo · Weisheit des Tages"
   },
   "flow": {
@@ -80,7 +80,7 @@
     "distance_km": 14
   },
   "previous": {
-    "generated_at": "2026-12-20T20:32:33.350961+00:00",
+    "generated_at": "2026-12-21T12:52:03.814771+00:00",
     "locations": {
       "start": {
         "tmax_median": null,
