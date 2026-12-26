@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T21:55:00.107756+00:00",
-  "generated_label": "25.12.2026, 21:55",
+  "generated_at": "2026-12-26T11:36:34.541301+00:00",
+  "generated_label": "26.12.2026, 11:36",
   "title": "Too busy for Beer – Boots-Wächter",
   "trip_date": "2026-07-26",
   "trip_date_label": "26.07.2026",
   "trip_start_time": "10:00",
-  "days_until": -152,
+  "days_until": -153,
   "locations": [
     {
       "id": "start",
@@ -61,7 +61,7 @@
     "status_label": "Warnung aktiv",
     "ampel": "gelb",
     "summary": "Es wird weiterhin vor dem Baden in der Donau abgeraten (Blaualgen/Cyanobakterien). Nicht schwimmen, nichts schlucken, Hände nicht im Flusswasser abspülen.",
-    "last_checked": "25.12.2026, 21:54",
+    "last_checked": "26.12.2026, 11:36",
     "official_url": "https://www.landkreis-kelheim.de/landratsamt/meldungen/",
     "news": [
       {
@@ -104,20 +104,20 @@
   },
   "trip_ampel": "gelb",
   "spruch": {
-    "text": "Wer am Steuer gähnt und schwankt, hat dem Fass zu tief gedankt.",
+    "text": "Ist der Himmel grau und schwer, schmeckt das Bier gleich doppelt sehr.",
     "by": "Käpt'n Flo · Weisheit des Tages"
   },
   "flow": {
-    "discharge": 243,
-    "kmh": 3.1,
-    "minutes": 37,
-    "halbe": 2.1,
+    "discharge": 304,
+    "kmh": 3.9,
+    "minutes": 46,
+    "halbe": 2.6,
     "level": "hoch",
     "level_emoji": "🟢",
     "distance_km": 14
   },
   "previous": {
-    "generated_at": "2026-12-25T12:04:21.083140+00:00",
+    "generated_at": "2026-12-25T21:55:00.107756+00:00",
     "locations": {
       "start": {
         "tmax_median": null,
